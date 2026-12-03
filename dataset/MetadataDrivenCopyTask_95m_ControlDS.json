@@ -1,0 +1,20 @@
+{
+	"name": "MetadataDrivenCopyTask_95m_ControlDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SSP_SQLdatabase",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "MetadataDrivenCopyTask_95m_20261202"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "SalesLT",
+			"table": "MainControlTable"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
