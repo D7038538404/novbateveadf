@@ -1,0 +1,138 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "mydevdatafactory0012"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageLS hellocsv_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageLSForCustomerAddress_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageLSHello_CSV_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageLs2_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStoragels_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"AzureSqlDatabase2_password": {
+			"value": ""
+		},
+		"AzureSqlDatabase2LS_password": {
+			"value": ""
+		},
+		"AzureSqlDatabaseLSEveBatch_password": {
+			"value": ""
+		},
+		"DS_Lookup_Foreach_LS_password": {
+			"value": ""
+		},
+		"LS_KN_GEN2_accountKey": {
+			"value": ""
+		},
+		"LS_SSP_ADLS_accountKey": {
+			"value": ""
+		},
+		"LS_SSP_SQLdatabase_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net"
+		},
+		"AzureDataLakeStorageLS hellocsv_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLSForCustomerAddress_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLSHello_CSV_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLs2_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStoragels_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"LS_KN_GEN2_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"LS_SSP_ADLS_properties_typeProperties_url": {
+			"value": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_server": {
+			"value": "mydevserver0003.database.windows.net"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"RestServiceLS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}

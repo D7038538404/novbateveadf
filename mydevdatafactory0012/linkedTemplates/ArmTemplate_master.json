@@ -1,0 +1,349 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "mydevdatafactory0012"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1'"
+		},
+		"AzureDataLakeStorageLS hellocsv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorageLS hellocsv'"
+		},
+		"AzureDataLakeStorageLSForCustomerAddress_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorageLSForCustomerAddress'"
+		},
+		"AzureDataLakeStorageLSHello_CSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorageLSHello_CSV'"
+		},
+		"AzureDataLakeStorageLs2_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorageLs2'"
+		},
+		"AzureDataLakeStoragels_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStoragels'"
+		},
+		"AzureSqlDatabase1_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzureSqlDatabase1'"
+		},
+		"AzureSqlDatabase2_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzureSqlDatabase2'"
+		},
+		"AzureSqlDatabase2LS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzureSqlDatabase2LS'"
+		},
+		"AzureSqlDatabaseLSEveBatch_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzureSqlDatabaseLSEveBatch'"
+		},
+		"DS_Lookup_Foreach_LS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_Lookup_Foreach_LS'"
+		},
+		"LS_KN_GEN2_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_KN_GEN2'"
+		},
+		"LS_SSP_ADLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SSP_ADLS'"
+		},
+		"LS_SSP_SQLdatabase_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SSP_SQLdatabase'"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net"
+		},
+		"AzureDataLakeStorageLS hellocsv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLSForCustomerAddress_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLSHello_CSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLs2_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStoragels_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"AzureSqlDatabase2LS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"AzureSqlDatabaseLSEveBatch_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"DS_Lookup_Foreach_LS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"LS_KN_GEN2_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"LS_SSP_ADLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://mydevstorageaccount.dfs.core.windows.net/"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver0003.database.windows.net"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"LS_SSP_SQLdatabase_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"RestServiceLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "mydevdatafactory0012_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"AzureDataLakeStorage1_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage1_accountKey')]"
+					},
+					"AzureDataLakeStorageLS hellocsv_accountKey": {
+						"value": "[parameters('AzureDataLakeStorageLS hellocsv_accountKey')]"
+					},
+					"AzureDataLakeStorageLSForCustomerAddress_accountKey": {
+						"value": "[parameters('AzureDataLakeStorageLSForCustomerAddress_accountKey')]"
+					},
+					"AzureDataLakeStorageLSHello_CSV_accountKey": {
+						"value": "[parameters('AzureDataLakeStorageLSHello_CSV_accountKey')]"
+					},
+					"AzureDataLakeStorageLs2_accountKey": {
+						"value": "[parameters('AzureDataLakeStorageLs2_accountKey')]"
+					},
+					"AzureDataLakeStoragels_accountKey": {
+						"value": "[parameters('AzureDataLakeStoragels_accountKey')]"
+					},
+					"AzureSqlDatabase1_password": {
+						"value": "[parameters('AzureSqlDatabase1_password')]"
+					},
+					"AzureSqlDatabase2_password": {
+						"value": "[parameters('AzureSqlDatabase2_password')]"
+					},
+					"AzureSqlDatabase2LS_password": {
+						"value": "[parameters('AzureSqlDatabase2LS_password')]"
+					},
+					"AzureSqlDatabaseLSEveBatch_password": {
+						"value": "[parameters('AzureSqlDatabaseLSEveBatch_password')]"
+					},
+					"DS_Lookup_Foreach_LS_password": {
+						"value": "[parameters('DS_Lookup_Foreach_LS_password')]"
+					},
+					"LS_KN_GEN2_accountKey": {
+						"value": "[parameters('LS_KN_GEN2_accountKey')]"
+					},
+					"LS_SSP_ADLS_accountKey": {
+						"value": "[parameters('LS_SSP_ADLS_accountKey')]"
+					},
+					"LS_SSP_SQLdatabase_password": {
+						"value": "[parameters('LS_SSP_SQLdatabase_password')]"
+					},
+					"AzureDataLakeStorage1_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageLS hellocsv_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageLS hellocsv_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageLSForCustomerAddress_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageLSForCustomerAddress_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageLSHello_CSV_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageLSHello_CSV_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageLs2_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageLs2_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStoragels_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStoragels_properties_typeProperties_url')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
+					},
+					"AzureSqlDatabase2_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase2_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase2_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase2_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase2_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase2_properties_typeProperties_userName')]"
+					},
+					"AzureSqlDatabase2LS_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase2LS_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase2LS_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase2LS_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase2LS_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase2LS_properties_typeProperties_userName')]"
+					},
+					"AzureSqlDatabaseLSEveBatch_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabaseLSEveBatch_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabaseLSEveBatch_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabaseLSEveBatch_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabaseLSEveBatch_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabaseLSEveBatch_properties_typeProperties_userName')]"
+					},
+					"DS_Lookup_Foreach_LS_properties_typeProperties_server": {
+						"value": "[parameters('DS_Lookup_Foreach_LS_properties_typeProperties_server')]"
+					},
+					"DS_Lookup_Foreach_LS_properties_typeProperties_database": {
+						"value": "[parameters('DS_Lookup_Foreach_LS_properties_typeProperties_database')]"
+					},
+					"DS_Lookup_Foreach_LS_properties_typeProperties_userName": {
+						"value": "[parameters('DS_Lookup_Foreach_LS_properties_typeProperties_userName')]"
+					},
+					"LS_KN_GEN2_properties_typeProperties_url": {
+						"value": "[parameters('LS_KN_GEN2_properties_typeProperties_url')]"
+					},
+					"LS_SSP_ADLS_properties_typeProperties_url": {
+						"value": "[parameters('LS_SSP_ADLS_properties_typeProperties_url')]"
+					},
+					"LS_SSP_SQLdatabase_properties_typeProperties_server": {
+						"value": "[parameters('LS_SSP_SQLdatabase_properties_typeProperties_server')]"
+					},
+					"LS_SSP_SQLdatabase_properties_typeProperties_database": {
+						"value": "[parameters('LS_SSP_SQLdatabase_properties_typeProperties_database')]"
+					},
+					"LS_SSP_SQLdatabase_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SSP_SQLdatabase_properties_typeProperties_userName')]"
+					},
+					"RestServiceLS_properties_typeProperties_url": {
+						"value": "[parameters('RestServiceLS_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "mydevdatafactory0012_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'mydevdatafactory0012_ArmTemplate_0')]"
+			]
+		}
+	]
+}
